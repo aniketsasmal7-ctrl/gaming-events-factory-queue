@@ -52,7 +52,7 @@ QUEUE_PATH = os.environ.get("QUEUE_PATH") or os.path.join(HERE, "queue.json")
 # ---------- account lock: the only Instagram account this publisher may post to ----------
 EXPECTED_USERNAME = "peakgamingevents"  # without "@"; the Peak Gaming Events page
 EXPECTED_IG_ID = "30651278214466705"  # Instagram's own id for @peakgamingevents (checked 2026-12-23)
-LOCKED_ACCOUNT_ID = ""  # fill in with its ca_... connection id from the GitHub "check" run
+LOCKED_ACCOUNT_ID = "ca_KLNtARWqlY6y"  # Composio connected_account_id of @peakgamingevents (GitHub check, 2026-12-23)
 FORBIDDEN_USERNAMES = {"gtainsidertips", "hanniesaysx", "mrbjewellerss", "peakpopculturee"}
 FORBIDDEN_IG_IDS = {"29491675417162989", "29698363816464951", "29558879280438127", "40690279507286316"}
 IG_USER_ID = ""                       # set by verify_account() from Instagram's own answer
